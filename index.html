@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Employees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>New Employees</h2>
+    <div class="form-row">
+    <div class="input-group">
+      <label>Enter Name</label>
+      <input type="text" id="name" />
+    </div>
+
+    <div class="input-group">
+      <label>Enter Profession</label>
+      <input type="text" id="profession" />
+    </div>
+
+    <div class="input-group">
+      <label>Enter Age</label>
+      <input type="number" id="age" />
+    </div>
+  </div>
+
+  <button class="add-btn" onclick="addUser()">Add User</button>
+  <div id="message"></div>
+  <div class="employees-section">
+    <h2>Added Employees</h2>
+    <p id="count" class="count-text">You have 0 Employees.</p>
+    <div id="list"></div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
